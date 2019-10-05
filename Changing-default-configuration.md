@@ -30,44 +30,52 @@ Description: TODO
 Possible values: True | False
 
 ### overlay_enable
-Description: TODO
+Description: Activates/deactivates all overlays.
 
 Possible values: True | False
 
 ### overlay_layout
-Description: TODO
+Description: Sets the number of overlays that can be displayed simultaneously.
 
 Possible values: SINGLE | DOUBLE
 
 ### overlay_1_mode
-Description: TODO
+Description: Sets the overlay mode for overlay 1.
 
 Possible values: FRAMEDATA | COMMAND_INPUT
+
+Additional notes: this value must be different than the value set for overlay_2_mode
 
 ### overlay_1_position
-Description: TODO
+Description: Sets the overlay position for overlay 1.
 
 Possible values: TOP | BOTTOM | DRAGGABLE
 
-### overlay_1_theme
-Description: TODO
+Additional notes: if this variable is set to TOP or BOTTOM, overlay_2_position must be different.
 
-Possible values: TODO
+### overlay_1_theme
+Description: Sets the overlay theme for overlay 1.
+
+Possible values: any folder name in *.\data\themes\overlay\[selected_overlay_mode_folder_name]* e.g: black_and_white if FRAMEDATA, playstation if COMMAND_INPUT.
 
 ### overlay_2_mode
-Description: TODO
+Description: Sets the overlay mode for overlay 2.
 
 Possible values: FRAMEDATA | COMMAND_INPUT
 
+Additional notes: this value must be different than the value set for overlay_1_mode
+
 ### overlay_2_position
-Description: TODO
+Description: Sets the overlay position for overlay 2.
 
 Possible values: TOP | BOTTOM | DRAGGABLE
 
-### overlay_2_theme
-Description: TODO
+Additional notes: if this variable is set to TOP or BOTTOM, overlay_2_position must be different.
 
-Possible values: TODO
+### overlay_2_theme
+Description: Sets the overlay theme for overlay 2.
+
+Possible values: any folder name in *.\data\themes\overlay\[selected_overlay_mode_folder_name]* e.g: black_and_white if FRAMEDATA, playstation if COMMAND_INPUT.
 
 ### framedata_overlay_columns
 Description: Sets the order and visibility of the columns of Frame data overlay.
