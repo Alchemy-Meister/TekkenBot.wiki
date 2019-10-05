@@ -15,14 +15,14 @@ Description: Activates/deactivates the overlay independent punish alarm.
 
 Possible values: True | False
 ### alarm_sound_folder
-Description: TODO
+Description: Specifies from which folder should the punish alarm load the sound resources.
 
-Possible values: TODO
+Possible values: any folder name available in *.\data\audios\sound\*, e.g.: quiz
 
 ### alarm_voice_folder
-Description: TODO
+Description: Specifies from which folder should the punish alarm load the voice resources.
 
-Possible values: TODO
+Possible values: any folder name available in *.\data\audios\voice\*, e.g.: tracy
 
 ### overlay_automatic_hide
 Description: TODO
