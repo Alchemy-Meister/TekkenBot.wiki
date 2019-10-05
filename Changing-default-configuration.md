@@ -94,7 +94,7 @@ Possible values: Any combination in order or number of elements from the followi
 Additional notes: Format is important, the list assignation can be written on a single line or multi-line (as in the previous list). If multi-line version is used, the last bracket must be aligned to members of the list, else a parsing error will occur.
 
 ### display_log_level
-Description: TODO
+Description: Makes TBP's graphical console to display or filter debugging messages.
 
 Possible values: DEBUG | INFO
 
