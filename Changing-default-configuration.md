@@ -1,7 +1,7 @@
 The first time TekkenBotPrime (TBP) is executed, it generates the settings.ini configuration file under *.\data* directory (see Figure 1). This file is used on every startup/reset to load TBP's default configuration and can be modified to player's appeal.
 
 <div align="center">
-  <p><img src=https://user-images.githubusercontent.com/5882817/66254974-14100300-e77e-11e9-9e64-06133a99c6c1.png></p>
+  <p><img src=https://user-images.githubusercontent.com/5882817/66256555-3fe7b480-e78f-11e9-9fcb-23d82dbfb153.png></p>
   <p>Figure 1: Example of settings.ini file.</p>
 </div>
 
@@ -72,7 +72,19 @@ Possible values: TODO
 ### framedata_overlay_columns
 Description: TODO
 
-Possible values: TODO
+Possible values: [
+    INPUT_COMMAND,
+    ATTACK_TYPE,
+    STARTUP_FRAMES,
+    ON_BLOCK_FRAMES,
+    ON_HIT_FRAMES,
+    ACTIVE_FRAMES,
+    TRACKING,
+    TOTAL_FRAMES,
+    RECOVERY_FRAMES,
+    OPPONENT_FRAMES,
+    NOTES
+    ]
 
 ### display_log_level
 Description: TODO
