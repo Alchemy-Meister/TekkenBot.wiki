@@ -1,0 +1,82 @@
+The first time TekkenBotPrime (TBP) is executed, it generates the settings.ini configuration file under *.\data* directory (see Figure 1). This file is used on every startup/reset to load TBP's default configuration and can be modified to player's appeal.
+
+<div align="center">
+  <p><img src=https://user-images.githubusercontent.com/5882817/66254974-14100300-e77e-11e9-9e64-06133a99c6c1.png></p>
+  <p>Figure 1: Example of settings.ini file.</p>
+</div>
+
+The following section describes the purpose of each variable and the possible values they can be assigned.
+
+### [DEFAULT]
+Do **NOT** touch this line.
+
+### alarm_enable
+Description: Activates/deactivates the overlay independent punish alarm.
+
+Possible values: True | False
+### alarm_sound_folder
+Description: TODO
+
+Possible values: TODO
+
+### alarm_voice_folder
+Description: TODO
+
+Possible values: TODO
+
+### overlay_automatic_hide
+Description: TODO
+
+Possible values: True | False
+
+### overlay_enable
+Description: TODO
+
+Possible values: True | False
+
+### overlay_layout
+Description: TODO
+
+Possible values: SINGLE | DOUBLE
+
+### overlay_1_mode
+Description: TODO
+
+Possible values: FRAMEDATA | COMMAND_INPUT
+
+### overlay_1_position
+Description: TODO
+
+Possible values: TOP | BOTTOM | DRAGGABLE
+
+### overlay_1_theme
+Description: TODO
+
+Possible values: TODO
+
+### overlay_2_mode
+Description: TODO
+
+Possible values: FRAMEDATA | COMMAND_INPUT
+
+### overlay_2_position
+Description: TODO
+
+Possible values: TOP | BOTTOM | DRAGGABLE
+
+### overlay_2_theme
+Description: TODO
+
+Possible values: TODO
+
+### framedata_overlay_columns
+Description: TODO
+
+Possible values: TODO
+
+### display_log_level
+Description: TODO
+
+Possible values: DEBUG | INFO
+
+Additional Notes: Setting display_log_level to DEBUG may have an impact on TBP's performance.
