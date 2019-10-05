@@ -70,7 +70,7 @@ Description: Sets the overlay position for overlay 2.
 
 Possible values: TOP | BOTTOM | DRAGGABLE
 
-Additional notes: if this variable is set to TOP or BOTTOM, overlay_2_position must be different.
+Additional notes: if this variable is set to TOP or BOTTOM, overlay_1_position must be different.
 
 ### overlay_2_theme
 Description: Sets the overlay theme for overlay 2.
