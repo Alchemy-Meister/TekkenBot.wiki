@@ -70,10 +70,14 @@ Description: TODO
 Possible values: TODO
 
 ### framedata_overlay_columns
-Description: TODO
+Description: Sets the order and visibility of the columns of Frame data overlay.
 
-Possible values: [
+Possible values: Any combination in order or number of elements from the following list:
+```
+[
     INPUT_COMMAND,
+    MOVE_ID,
+    MOVE_NAME,
     ATTACK_TYPE,
     STARTUP_FRAMES,
     ON_BLOCK_FRAMES,
@@ -85,6 +89,9 @@ Possible values: [
     OPPONENT_FRAMES,
     NOTES
     ]
+```
+
+Additional notes: Format is important, the list assignation can be written on a single line or multi-line (as in the previous list). If multi-line version is used, the last bracket must be aligned to members of the list, else a parsing error will occur.
 
 ### display_log_level
 Description: TODO
