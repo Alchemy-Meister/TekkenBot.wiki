@@ -1,3 +1,4 @@
 Welcome to the TekkenBot wiki!
 
-[Changing default configuration](https://github.com/Alchemy-Meister/TekkenBot/wiki/Changing-default-configuration)
+- [Changing default configuration](/Alchemy-Meister/TekkenBot/wiki/Changing-default-configuration)
+- [Updating memory_address.ini](/Alchemy-Meister/TekkenBot/wiki/Updating-memory_address.ini)
